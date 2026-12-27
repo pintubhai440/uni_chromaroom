@@ -1,0 +1,6 @@
+{
+  "name": "ChromaRoom Studio",
+  "description": "Smart Wall Paint Visualizer with CIE LAB color science, dual-tone wall selection, 3D lighting sandbox, and painter cost reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
